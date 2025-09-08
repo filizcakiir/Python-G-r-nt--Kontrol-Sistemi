@@ -1,0 +1,1 @@
+Python ile Görüntü Kontrol Sistemi projemde barkod okuma sistemi mevcuttur aynı zamanda fotoğraf çekme güncel tarih ve zamanına göre 1 yerel sunucu ve 2 farklı depolama sistemine isteğe bağlı anlık olarak paylaşım yapılır
