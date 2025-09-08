@@ -1,0 +1,79 @@
+/* Genel stil ayarları */
+QWidget {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Giriş formu stili */
+QWidget#login-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    width: 300px;
+    text-align: center;
+}
+
+/* Başlık stili */
+QLabel#login-title,
+QLabel#aws_s3-title,
+QLabel#scp-title,
+QLabel#polypus-title {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Form stili */
+QWidget#login-form,
+QWidget#aws_s3-form,
+QWidget#scp-form,
+QWidget#polypus-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Form etiketleri */
+QLabel {
+    font-size: 14px;
+}
+
+/* Form giriş alanları */
+QLineEdit {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Form butonları */
+QPushButton {
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+QPushButton:hover {
+    background-color: #555;
+}
+
+/* Geri Dön bağlantısı stili */
+QLabel#back-link {
+    display: block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #007bff;
+}
+
+QLabel#back-link:hover {
+    text-decoration: underline;
+}
+
+/* Hata mesajı stili */
+QLabel#error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}

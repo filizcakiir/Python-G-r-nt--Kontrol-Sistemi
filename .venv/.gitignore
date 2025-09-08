@@ -1,0 +1,13 @@
+# Python genel
+__pycache__/
+*.py[cod]
+
+# IDE klasörleri
+.vscode/
+.idea/
+
+# Derlenmiş / büyük dosyalar
+*.exe
+*.pkg
+build/
+dist/
